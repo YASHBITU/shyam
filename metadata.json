@@ -1,0 +1,7 @@
+{
+  "name": "Shyam Jewels - L'Opulence Royale",
+  "description": "An ultra-high-end luxury jewellery e-commerce experience with cinematic animations, dark obsidian aesthetics, and champagne gold accents.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
